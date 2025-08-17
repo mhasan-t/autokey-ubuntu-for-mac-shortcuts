@@ -1,1 +1,1 @@
-keys.keyboard_c("<ctrl>+send")
+keyboard.send_keys("<ctrl>+c")

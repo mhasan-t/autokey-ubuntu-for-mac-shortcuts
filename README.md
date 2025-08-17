@@ -46,4 +46,4 @@ sudo apt install autokey-qt
 | Select Previous Word   | Ctrl+Left       | Alt+Left       |
 | Move After Right Word  | Ctrl+Alt+Right  | Alt+Ctrl+Right |
 | Move Before Left Word  | Ctrl+Alt+Left   | Alt+Ctrl+Left  |
-
+| Search Files VSCode    | Ctrl+P          | Super+P        |

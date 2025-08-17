@@ -1,8 +1,10 @@
 {
     "type": "script",
-    "description": "MoveLineDown",
+    "description": "Search Files",
     "store": {},
-    "modes": [3],
+    "modes": [
+        3
+    ],
     "usageCount": 0,
     "prompt": false,
     "omitTrigger": false,
@@ -16,8 +18,10 @@
         "wordChars": "[\\w]"
     },
     "hotkey": {
-        "modifiers": ["<alt>"],
-        "hotKey": "<alt>+<down>"
+        "modifiers": [
+            "<super>"
+        ],
+        "hotKey": "p"
     },
     "filter": {
         "regex": null,
