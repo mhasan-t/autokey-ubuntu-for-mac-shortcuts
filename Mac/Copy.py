@@ -1,0 +1,1 @@
+keys.keyboard_c("<ctrl>+send")
